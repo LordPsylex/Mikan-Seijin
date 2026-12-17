@@ -4,4 +4,4 @@ Added themes to the dialog box, win 95, XP and the default windows theme.
 
 ![Local Image](Untitled.png)
 
-![Local Image](Untitled2.png)
+![Local Image](Untitled3.png)

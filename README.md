@@ -6,4 +6,8 @@ Added Volume slider<br>
 
 ![Local Image](Untitled.png)
 
+![Local Image](Untitled2.png)
+
 ![Local Image](Untitled3.png)
+
+![Local Image](Untitled4.png)

@@ -1,5 +1,6 @@
 An updated version of the Orange screenmate!<br>
 Now updated to run on 32/64 systems without needing a bunch of extra help!<br>
+New animations, new features and a whole new way of controlling your orange!
 
 
 ![Local Image](Untitled.png)
